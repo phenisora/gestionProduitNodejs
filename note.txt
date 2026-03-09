@@ -1,0 +1,7 @@
+bcrypt: pour 
+
+joi: pour creer de s
+
+multer : gere le chargement des images
+
+sequelize: c'est l'ORM pour mapper tout type de base de donnees
